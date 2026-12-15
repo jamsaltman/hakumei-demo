@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#faf8f3">
+  <meta name="description" content="薄明焙煎室は、少量ずつ豆を焙煎する架空の珈琲店です。浅煎りから深煎りまで、三つの定番とおいしい淹れ方をご紹介します。">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+  <title>自家焙煎珈琲｜薄明焙煎室（架空店舗のデモ）</title>
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip">本文へ移動</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-current="page" aria-label="薄明焙煎室 ホーム">
+        <img src="mark.svg" width="48" height="48" alt="">
+        <span>薄明焙煎室<small lang="en">HAKUMEI ROASTERY</small></span>
+      </a>
+      <button type="button" class="menu-toggle" aria-controls="site-nav" aria-expanded="false" hidden>
+        <span>メニュー</span><i aria-hidden="true"></i>
+      </button>
+      <nav aria-label="メイン" id="site-nav">
+        <a href="beans.html">珈琲豆</a>
+        <a href="roastery.html">焙煎室について</a>
+        <a href="visit.html">ご来店案内</a>
+        <a href="contact.html">お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-gallery" id="gallery">
+        <img src="images/shop.jpg" alt="朝の光が差し込む木製カウンターとエスプレッソマシン" fetchpriority="high">
+        <img src="images/pour.jpg" alt="ドリッパーでふっくらと膨らむ珈琲の粉" loading="lazy" hidden>
+        <img src="images/roaster.jpg" alt="焙煎機の冷却槽に広がる珈琲豆と撹拌アーム" loading="lazy" hidden>
+      </div>
+      <div class="hero-inner wrap">
+        <div class="hero-copy">
+          <p class="kicker" lang="en">Small Batch Coffee</p>
+          <h1 id="hero-title">朝をほどく、<br>一杯の珈琲。</h1>
+          <a href="beans.html" class="button light">珈琲豆を選ぶ <svg class="arrow" viewBox="0 0 32 16" width="32" height="16" aria-hidden="true"><path d="M1 8h29m-7-6.5L30 8l-7 6.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+        </div>
+        <div class="gallery-controls" role="group" aria-label="写真の切り替え" hidden>
+          <span class="gallery-count" aria-hidden="true">01</span><span class="gallery-track" aria-hidden="true"></span><span aria-hidden="true">03</span>
+          <button type="button" aria-controls="gallery" aria-label="前の写真"><svg class="arrow" viewBox="0 0 32 16" width="32" height="16" aria-hidden="true"><path d="M1 8h29m-7-6.5L30 8l-7 6.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+          <button type="button" aria-controls="gallery" aria-label="次の写真"><svg class="arrow" viewBox="0 0 32 16" width="32" height="16" aria-hidden="true"><path d="M1 8h29m-7-6.5L30 8l-7 6.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+          <span class="sr-only" role="status"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap split home-beans" aria-labelledby="beans-heading">
+      <div class="split-copy">
+        <p class="kicker" lang="en">Our Beans</p>
+        <h2 id="beans-heading">三つの味わい。</h2>
+        <p>果実のような酸味から、深くほろ苦い余韻まで。<br class="wide-break">その日の気分に合わせて選べる、定番の珈琲豆です。</p>
+        <ul class="blend-list">
+          <li><a href="beans.html#asatsuyu" class="asatsuyu">
+            <span class="roast">浅煎り</span><span class="blend-name">朝露</span>
+            <span class="note">白桃とベルガモット</span><svg class="arrow" viewBox="0 0 32 16" width="32" height="16" aria-hidden="true"><path d="M1 8h29m-7-6.5L30 8l-7 6.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </a></li>
+          <li><a href="beans.html#hinata" class="hinata">
+            <span class="roast">中煎り</span><span class="blend-name">日向</span>
+            <span class="note">蜂蜜とアーモンド</span><svg class="arrow" viewBox="0 0 32 16" width="32" height="16" aria-hidden="true"><path d="M1 8h29m-7-6.5L30 8l-7 6.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </a></li>
+          <li><a href="beans.html#yoi" class="yoi">
+            <span class="roast">深煎り</span><span class="blend-name">宵</span>
+            <span class="note">カカオとくるみ</span><svg class="arrow" viewBox="0 0 32 16" width="32" height="16" aria-hidden="true"><path d="M1 8h29m-7-6.5L30 8l-7 6.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </a></li>
+        </ul>
+      </div>
+      <div class="photo"><img src="images/beans.jpg" alt="温かな光に照らされた焙煎後の珈琲豆" loading="lazy"></div>
+    </section>
+
+    <section class="story-band" aria-labelledby="story-heading">
+      <div class="wrap split">
+        <div class="photo"><img src="images/roaster.jpg" alt="焙煎機の冷却槽に広がる珈琲豆" loading="lazy"></div>
+        <div class="split-copy">
+          <p class="kicker" lang="en">The Roastery</p>
+          <h2 id="story-heading">香りを聴く。</h2>
+          <p>豆がぱちぱちと音を立て、青い香りが甘い香りに変わる。色と音と香りを頼りに、小さな焙煎機で少しずつ煎り上げます。</p>
+          <a href="roastery.html" class="text-link">焙煎室について <svg class="arrow" viewBox="0 0 32 16" width="32" height="16" aria-hidden="true"><path d="M1 8h29m-7-6.5L30 8l-7 6.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap split home-visit" aria-labelledby="visit-heading">
+      <div class="split-copy">
+        <p class="kicker" lang="en">Visit Us</p>
+        <h2 id="visit-heading">一杯から、どうぞ。</h2>
+        <p>カウンターでは、定番の珈琲豆をハンドドリップで。豆選びに迷ったら、好きな朝ごはんのお話からお聞かせください。</p>
+        <a href="visit.html" class="text-link">ご来店案内 <svg class="arrow" viewBox="0 0 32 16" width="32" height="16" aria-hidden="true"><path d="M1 8h29m-7-6.5L30 8l-7 6.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+      </div>
+      <div class="photo"><img src="images/pour.jpg" alt="ハンドドリップで蒸らした珈琲の粉" loading="lazy"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <a href="index.html" class="brand" aria-current="page" aria-label="薄明焙煎室 ホーム">
+        <img src="mark.svg" width="48" height="48" alt="">
+        <span>薄明焙煎室<small lang="en">HAKUMEI ROASTERY</small></span>
+      </a>
+        <nav aria-label="フッター">
+        <a href="index.html" aria-current="page">ホーム</a>
+        <a href="beans.html">珈琲豆</a>
+        <a href="roastery.html">焙煎室について</a>
+        <a href="visit.html">ご来店案内</a>
+        <a href="contact.html">お問い合わせ</a>
+        </nav>
+      </div>
+      <div class="fine-print">
+        <p>架空の珈琲店を題材にしたデモサイトです。実際の営業・販売・お問い合わせ受付は行っていません。</p>
+        <p>デザイン・実装に生成AI（<span lang="en">OpenAI Codex</span>）を使用しています。</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
